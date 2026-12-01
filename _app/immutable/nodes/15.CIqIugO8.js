@@ -1,0 +1,1 @@
+import{n as e}from"../chunks/BLXQ4ufn.js";import{n as t}from"../chunks/C0O6-7SN.js";var n=e({load:()=>r,prerender:()=>!0});function r(){throw t(308,`https://discord.gg/e6MW7hDSAp`,{external:!0})}export{n as universal};

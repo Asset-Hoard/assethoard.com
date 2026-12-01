@@ -1,0 +1,1 @@
+import{n as e}from"../chunks/BLXQ4ufn.js";import{n as t}from"../chunks/C0O6-7SN.js";var n=e({load:()=>r,prerender:()=>!0});function r(){throw t(308,`/press-kit`)}export{n as universal};
