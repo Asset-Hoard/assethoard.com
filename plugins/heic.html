@@ -149,6 +149,19 @@
 								if (noisy.test(frames[j].filename || "")) return true;
 							}
 						}
+						// A SyntaxError whose frames all lack a file came from a string run through eval or new Function.
+						// The site's only such string is the feature check above, so these are injected scripts
+						// (scrapers, automation tools, extensions) evaluating fetched HTML or similar
+						for (var s = 0; s < traces.length; s++) {
+							var sx = traces[s].exception || {};
+							var sf = traces[s].frames || [];
+							if (!/SyntaxError/.test((sx["class"] || "") + " " + (sx.description || "")) || !sf.length) continue;
+							var anonymous = true;
+							for (var t = 0; t < sf.length; t++) {
+								if (!/^(\(unknown\)|<anonymous>|)$/.test(sf[t].filename || "")) anonymous = false;
+							}
+							if (anonymous) return true;
+						}
 					} catch (e) {}
 					return false;
 				},
@@ -204,15 +217,15 @@
 			
 			<script>
 				{
-					__sveltekit_127xud7 = {
+					__sveltekit_1sy7g0s = {
 						base: new URL("..", location).pathname.slice(0, -1),
-						version: "1796152358780"
+						version: "1796585299280"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("../_app/immutable/entry/start.DNIkNik8.js").then(async (kit) => {
-						kit.init(__sveltekit_127xud7);
+						kit.init(__sveltekit_1sy7g0s);
 						const app = await import("../_app/immutable/entry/app.ClRTgHIq.js");
 						kit.start(app, element, {
 							node_ids: [0, 57],
