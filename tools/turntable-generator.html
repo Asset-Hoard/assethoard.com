@@ -81,6 +81,7 @@
 						return false;
 					}
 					reloading = true;
+					window.__ahReloading = true;
 					location.reload();
 					return true;
 				};
@@ -139,6 +140,10 @@
 							text += " " + (ex.message || "") + " " + (ex.description || "");
 						}
 						if (window.__ahStaleReload && window.__ahStaleReload(text)) return true;
+						// Once that reload is under way, Vite's import helper resolves the failed import to undefined
+						// (the handler above cancels its error), so SvelteKit then fails with errors like
+						// "Cannot read properties of undefined (reading 'component')". The page is already reloading.
+						if (window.__ahReloading) return true;
 						// Browser page translation (Chrome, Google app) wraps text in <font>, which the site never uses,
 						// and its injected script can overflow the stack walking the DOM
 						if (/Maximum call stack size exceeded/.test(text) && document.querySelector("font")) return true;
@@ -223,15 +228,15 @@
 			
 			<script>
 				{
-					__sveltekit_1sy7g0s = {
+					__sveltekit_2w3051 = {
 						base: new URL("..", location).pathname.slice(0, -1),
-						version: "1796585299280"
+						version: "1796935361893"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("../_app/immutable/entry/start.DNIkNik8.js").then(async (kit) => {
-						kit.init(__sveltekit_1sy7g0s);
+						kit.init(__sveltekit_2w3051);
 						const app = await import("../_app/immutable/entry/app.ClRTgHIq.js");
 						kit.start(app, element, {
 							node_ids: [0, 98],
