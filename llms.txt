@@ -47,7 +47,7 @@
 - [/docs/filetype-support](https://assethoard.com/docs/filetype-support): Every file format AssetHoard can index and preview.
 - [/docs/3d](https://assethoard.com/docs/3d): Working with 3D models such as FBX, OBJ, and glTF.
 - [/docs/materials](https://assethoard.com/docs/materials): Importing and previewing materials and texture sets.
-- [/docs/choose-a-renderer](https://assethoard.com/docs/choose-a-renderer): Choosing a renderer for 3D and material previews.
+- [/docs/choose-a-renderer](https://assethoard.com/docs/choose-a-renderer): How AssetHoard picks a renderer for each asset (pixel art, smooth, lit normal map, audio spectrogram), re-detecting renderers, and overriding them per asset, bundle or category.
 - [/docs/variants](https://assethoard.com/docs/variants): How asset variants work.
 - [/docs/group-pbr-textures](https://assethoard.com/docs/group-pbr-textures): Group loose PBR texture maps into one material: channels detected from file names, a lit sphere preview, and export or drag-out as a self-contained MaterialX (.mtlx) folder.
 - [/docs/spritesheet-slicing](https://assethoard.com/docs/spritesheet-slicing): Slice a spritesheet into frames with Grid or Auto detection, build sprite sets, and export as GIF, packed sheet or per-frame PNGs.
@@ -154,6 +154,7 @@
 - [/blog/hello-world](https://assethoard.com/blog/hello-world): We built the asset manager we wished existed. No accounts, no subscriptions, no uploading your files to someone else's server. Just you and your hoard.
 
 ## Releases
+- [/releases/0.3.4](https://assethoard.com/releases/0.3.4): AssetHoard 0.3.4: imports show up in seconds, normal maps get a lit preview, audio gets a spectrogram and the welcome wizard makes way for a big drop zone.
 - [/releases/0.3.3](https://assethoard.com/releases/0.3.3): AssetHoard 0.3.3: drop files and folders onto the window to import, trim audio on its waveform, preview Blockbench models in 3D and make your own colour themes.
 - [/releases/0.3.2](https://assethoard.com/releases/0.3.2): AssetHoard 0.3.2: find similar images and sprites in your library, drag Unity prefabs out of a .unitypackage with every dependency, and filter assets by licence.
 - [/releases/0.3.1](https://assethoard.com/releases/0.3.1): AssetHoard now supports plugins, starting with HEIC photos and a Godot editor plugin. Also: watched folders that follow renames and moves, one place to fix missing files, filters beside the library, audio export, Spine and LightWave support, and faster big libraries.
