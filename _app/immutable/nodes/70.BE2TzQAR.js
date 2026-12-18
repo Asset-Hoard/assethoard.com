@@ -1,4 +1,4 @@
-import{$ as e,B as t,M as n,P as r,_ as i,dt as a}from"../chunks/Bg4wuCRM.js";import"../chunks/ejyo-4v4.js";var o=r(`<div class="page-header svelte-1e0rsuc"><div class="container"><h1>Terms of service</h1> <p class="page-subtitle svelte-1e0rsuc">Last updated: August 2026</p></div></div> <section class="section"><div class="container content svelte-1e0rsuc"><h2 class="svelte-1e0rsuc">The short version</h2> <p class="svelte-1e0rsuc">AssetHoard is software you download and run on your own machine. It is currently in
+import{$ as e,B as t,M as n,P as r,_ as i,dt as a}from"../chunks/Bg4wuCRM.js";import"../chunks/ejyo-4v4.js";var o=r(`<div class="page-header svelte-1e0rsuc"><div class="container"><h1>Terms of service</h1> <p class="page-subtitle svelte-1e0rsuc">Last updated: December 2026</p></div></div> <section class="section"><div class="container content svelte-1e0rsuc"><h2 class="svelte-1e0rsuc">The short version</h2> <p class="svelte-1e0rsuc">AssetHoard is software you download and run on your own machine. It is currently in
 			free beta, so it is provided as-is while we keep building it. You own your assets and
 			your data, we don't. Be reasonable and don't misuse the app or this website.</p> <h2 class="svelte-1e0rsuc">Accepting these terms</h2> <p class="svelte-1e0rsuc">By downloading, installing, or using the AssetHoard application, or by using this
 			website, you agree to these terms. If you don't agree, please don't use AssetHoard.
@@ -15,9 +15,11 @@ import{$ as e,B as t,M as n,P as r,_ as i,dt as a}from"../chunks/Bg4wuCRM.js";im
 			error-free, or that it will meet your specific requirements.</p> <h2 class="svelte-1e0rsuc">Limitation of liability</h2> <p class="svelte-1e0rsuc">To the maximum extent permitted by law, AssetHoard and its makers are not liable for
 			any loss of data, loss of profits, or any indirect or consequential damages arising
 			from your use of the software. Nothing in these terms excludes any rights you have
-			under the Australian Consumer Law that cannot be excluded.</p> <h2 class="svelte-1e0rsuc">Pricing and payment</h2> <p class="svelte-1e0rsuc">AssetHoard is free to use during the beta period. Paid licences are planned for the
-			1.0 release. When pricing is introduced, we'll update these terms and make the changes
-			clear before they apply to you.</p> <h2 class="svelte-1e0rsuc">Third-party services</h2> <p class="svelte-1e0rsuc">AssetHoard relies on a small number of external services. How we handle any data is
+			under the Australian Consumer Law that cannot be excluded.</p> <h2 class="svelte-1e0rsuc">Pricing and payment</h2> <p class="svelte-1e0rsuc">AssetHoard is free to use during the open beta. A licence is a one-time purchase of
+			$49 USD, discounted to $29 until 31st December 2026, with no subscription. It covers
+			every update within the major version you buy, and licences bought during the beta
+			cover all of 1.x. From 1.0 on 27th January 2027, the full app is free to try for 30
+			days, then a licence is needed to keep using it.</p> <h2 class="svelte-1e0rsuc">Third-party services</h2> <p class="svelte-1e0rsuc">AssetHoard relies on a small number of external services. How we handle any data is
 			covered in our <a href="/privacy" title="AssetHoard privacy policy">privacy policy</a>.</p> <ul class="svelte-1e0rsuc"><li class="svelte-1e0rsuc"><strong class="svelte-1e0rsuc">Downloads and updates:</strong> Releases and update checks are served via GitHub</li> <li class="svelte-1e0rsuc"><strong class="svelte-1e0rsuc">Newsletter and feedback:</strong> Optional forms on this website that you choose to submit</li></ul> <h2 class="svelte-1e0rsuc">Changes to these terms</h2> <p class="svelte-1e0rsuc">We may update these terms from time to time. When we do, we'll change the "last
 			updated" date above. Continuing to use AssetHoard after an update means you accept the
 			revised terms.</p> <h2 class="svelte-1e0rsuc">Governing law</h2> <p class="svelte-1e0rsuc">These terms are governed by the laws of Victoria, Australia. Any disputes will be
