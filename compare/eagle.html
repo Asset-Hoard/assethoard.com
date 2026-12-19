@@ -124,6 +124,9 @@
 							}
 						}
 						if (window.__ahLegacy) return true;
+						// Copies of the site saved or mirrored elsewhere (e.g. scrapers re-hosting the HTML on a CDN)
+						// fail to load the build's relative imports: only report from our own hosts
+						if (!/^(www\.)?assethoard\.com$|^localhost$|^127\.0\.0\.1$/.test(window.location.hostname)) return true;
 						var botPattern = /bot|crawler|spider|headless|lightpanda|webindexer/i;
 						if (botPattern.test(navigator.userAgent)) return true;
 						// Some headless crawlers spoof a mobile user agent but still list HeadlessChrome in the client hints
@@ -246,15 +249,15 @@
 			
 			<script>
 				{
-					__sveltekit_17bb88l = {
+					__sveltekit_1m8np4j = {
 						base: new URL("..", location).pathname.slice(0, -1),
-						version: "1797721669720"
+						version: "1797721828855"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("../_app/immutable/entry/start.DNIkNik8.js").then(async (kit) => {
-						kit.init(__sveltekit_17bb88l);
+						kit.init(__sveltekit_1m8np4j);
 						const app = await import("../_app/immutable/entry/app.oIAXRjJt.js");
 						kit.start(app, element, {
 							node_ids: [0, 12],
