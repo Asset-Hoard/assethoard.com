@@ -34,19 +34,6 @@
 		<!-- Metricool tracking -->
 		<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"1922197c2aca92055b2917a11194ef01"})});</script>
 
-		<!-- Google Reader Revenue Manager (Subscribe with Google) -->
-		<script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
-		<script>
-			(self.SWG_BASIC = self.SWG_BASIC || []).push( basicSubscriptions => {
-				basicSubscriptions.init({
-					type: "NewsArticle",
-					isPartOfType: ["Product"],
-					isPartOfProductId: "CAowt4XIDA:openaccess",
-					clientOptions: { theme: "light", lang: "en" },
-				});
-			});
-		</script>
-
 		<!-- Array.prototype.at for Chrome < 92 (old Samsung Internet): Amplitude's web-vitals code calls it -->
 		<script>
 			if (!Array.prototype.at) {
@@ -150,7 +137,7 @@
 						// Browser page translation (Chrome, Google app) wraps text in <font>, which the site never uses,
 						// and its injected script can overflow the stack walking the DOM
 						if (/Maximum call stack size exceeded/.test(text) && document.querySelector("font")) return true;
-						var noisy = /^(chrome|moz|safari(-web)?)-extension:\/\/|news\.google\.com\/swg\/|apis\.google\.com\/js\//;
+						var noisy = /^(chrome|moz|safari(-web)?)-extension:\/\/|apis\.google\.com\/js\//;
 						for (var i = 0; i < traces.length; i++) {
 							var frames = traces[i].frames || [];
 							for (var j = 0; j < frames.length; j++) {
@@ -234,15 +221,15 @@
 			
 			<script>
 				{
-					__sveltekit_1m8np4j = {
+					__sveltekit_scvb7c = {
 						base: new URL("..", location).pathname.slice(0, -1),
-						version: "1797721828855"
+						version: "1797722070630"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("../_app/immutable/entry/start.DNIkNik8.js").then(async (kit) => {
-						kit.init(__sveltekit_1m8np4j);
+						kit.init(__sveltekit_scvb7c);
 						const app = await import("../_app/immutable/entry/app.oIAXRjJt.js");
 						kit.start(app, element, {
 							node_ids: [0, 90],
