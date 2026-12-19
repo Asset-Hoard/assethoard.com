@@ -6,7 +6,48 @@
 		<atom:link href="https://assethoard.com/rss.xml" rel="self" type="application/rss+xml" />
 		<description>Guides, artist spotlights, indie life and engineering deep dives from the team behind AssetHoard, the local-first asset manager for indie game developers.</description>
 		<language>en-au</language>
-		<lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<item>
+			<title>AssetHoard 1.0 arrives on 27th January 2027</title>
+			<link>https://assethoard.com/blog/assethoard-1-0-is-coming</link>
+			<guid isPermaLink="true">https://assethoard.com/blog/assethoard-1-0-is-coming</guid>
+			<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+			<dc:creator>The AssetHoard Team</dc:creator>
+			<category>AssetHoard news</category>
+			<description>AssetHoard 1.0 launches on 27th January 2027 with a 30-day free trial. What changes for beta users, licence holders and everyone else, and what comes next.</description>
+			<content:encoded><![CDATA[<p><img src="https://assethoard.com/blog/2026/2026-12-assethoard-1-0-is-coming.jpg" alt="Out of beta, 27th January: the AssetHoard 1.0 launch date beside a grid of game asset thumbnails" /></p>
+<p>AssetHoard is a local-first desktop asset manager for indie game developers and digital artists, on Windows, macOS and Linux. After a year of open beta, version 1.0 launches on <strong>27th January 2027</strong>.</p>
+<p>This post covers what changes between now and then, what it means if you already use AssetHoard, and what we are building next.</p>
+<h2 id="what-the-open-beta-built">What the open beta built</h2><p>The open beta shaped most of what AssetHoard is today. Since it began, AssetHoard has picked up native support for Godot, Unity, Unreal and GameMaker packages, local semantic search, search by image with Find Similar, PBR material grouping, watch folders that follow renames and deletions, plugins, audio trimming, Blockbench models with their animations, and a theme editor.</p>
+<p>Much of that list came straight from bug reports, feature requests and conversations on Discord. Thank you to everyone who took part.</p>
+<h2 id="what-changes-and-when">What changes, and when</h2><ol class="post-timeline">
+<li class="post-timeline__item post-timeline__item--current"><p class="post-timeline__date">Now to 31st December 2026</p><p class="post-timeline__text">A licence is $29 (usually $49), one-time. The app is free to use.</p></li>
+<li class="post-timeline__item"><p class="post-timeline__date">1st January</p><p class="post-timeline__text">The beta discount ends and a licence is back to its usual $49, one-time. The app stays free to use until launch.</p></li>
+<li class="post-timeline__item post-timeline__item--key"><p class="post-timeline__date">27th January</p><p class="post-timeline__text">AssetHoard 1.0. A licence is needed from here, with a 30-day free trial.</p></li>
+</ol><p>The discount ends at 11:59pm US Pacific time on 31st December, which is 6:59pm on 1st January in Melbourne.</p>
+<p>Every licence is a one-time purchase with no subscription. It works on up to two devices, and it covers every 1.x update, starting with 1.0 itself.</p>
+<h2 id="if-you-already-use-assethoard">If you already use AssetHoard</h2><p><strong>You bought a licence.</strong> There is nothing to do. Your licence keeps working and covers 1.0 and every 1.x update after it.</p>
+<p><strong>You use the free beta.</strong> Nothing changes until 27th January. From launch day you get the same 30-day trial as everyone else, with full functionality. If you want a licence for $29, buy before the end of 31st December.</p>
+<h2 id="what-comes-after-1-0">What comes after 1.0</h2><p>These are some of the things planned for updates after 1.0, through the 1.x releases. Every 1.x update is included with your licence.</p>
+<ul>
+<li><strong>Library centralisation.</strong> Choose whether AssetHoard catalogues your assets where they are, or manages the files for you. This is the groundwork for much of what follows.</li>
+<li><strong>Faster imports.</strong> Bringing a large library in should feel quick and safe, not like a leap of faith.</li>
+<li><strong>Projects.</strong> Projects are getting more useful, so you can gather everything a game needs in one place.</li>
+<li><strong>Your library, your location.</strong> Keep the AssetHoard database wherever you like, on any operating system.</li>
+<li><strong>More languages.</strong> AssetHoard is being translated, starting in 2027.</li>
+<li><strong>More connections.</strong> Deeper links into the applications you use every day, such as Blender and Unreal.</li>
+<li><strong>A plugin SDK.</strong> Build your own plugins for the file types and tools that matter to you.</li>
+<li><strong>More ways to manage your libraries.</strong></li>
+<li><strong>Asset versioning.</strong> Keep track of how an asset changes over time.</li>
+<li><strong>And more.</strong></li>
+</ul>
+<p>The full 1.0 release notes arrive on 27th January.</p>
+<h2 id="get-the-beta-discount">Get the beta discount</h2><p>If AssetHoard already earns its place on your machine, now is the cheapest it will be. <a href="https://assethoard.com/purchase" title="Buy AssetHoard for $29">Buy AssetHoard for $29</a> until 31st December. It is usually $49.</p>
+<p>If you are still deciding, <a href="https://assethoard.com/downloads" title="download it free">download it free</a> and come and say hello on <a href="https://assethoard.com/discord" title="Discord">Discord</a>.</p>
+<hr>
+<p><em>The AssetHoard team</em></p>
+]]></content:encoded>
+		</item>
 		<item>
 			<title>Your indie game is a business the moment you charge for it</title>
 			<link>https://assethoard.com/blog/your-indie-game-is-a-business</link>
