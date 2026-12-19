@@ -1,1 +1,0 @@
-function e(e=new Date){return e.toISOString().slice(0,10)<=`2026-12-31`?{"@type":`Offer`,price:29 .toFixed(2),priceCurrency:`USD`,priceValidUntil:`2026-12-31`}:{"@type":`Offer`,price:49 .toFixed(2),priceCurrency:`USD`}}export{e as t};

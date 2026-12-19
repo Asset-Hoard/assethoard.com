@@ -16,9 +16,9 @@ import{$ as e,B as t,M as n,P as r,_ as i,dt as a}from"../chunks/Bg4wuCRM.js";im
 			any loss of data, loss of profits, or any indirect or consequential damages arising
 			from your use of the software. Nothing in these terms excludes any rights you have
 			under the Australian Consumer Law that cannot be excluded.</p> <h2 class="svelte-1e0rsuc">Pricing and payment</h2> <p class="svelte-1e0rsuc">AssetHoard is free to use during the open beta. A licence is a one-time purchase of
-			$49 USD, discounted to $29 until 31st December 2026, with no subscription. It covers
+			$49 USD, discounted to $29 until 14th January 2027, with no subscription. It covers
 			every update within the major version you buy, and licences bought during the beta
-			cover all of 1.x. From 1.0 on 27th January 2027, the full app is free to try for 30
+			cover all of 1.x. From 1.0 on 16th February 2027, the full app is free to try for 30
 			days, then a licence is needed to keep using it.</p> <h2 class="svelte-1e0rsuc">Third-party services</h2> <p class="svelte-1e0rsuc">AssetHoard relies on a small number of external services. How we handle any data is
 			covered in our <a href="/privacy" title="AssetHoard privacy policy">privacy policy</a>.</p> <ul class="svelte-1e0rsuc"><li class="svelte-1e0rsuc"><strong class="svelte-1e0rsuc">Downloads and updates:</strong> Releases and update checks are served via GitHub</li> <li class="svelte-1e0rsuc"><strong class="svelte-1e0rsuc">Newsletter and feedback:</strong> Optional forms on this website that you choose to submit</li></ul> <h2 class="svelte-1e0rsuc">Changes to these terms</h2> <p class="svelte-1e0rsuc">We may update these terms from time to time. When we do, we'll change the "last
 			updated" date above. Continuing to use AssetHoard after an update means you accept the
