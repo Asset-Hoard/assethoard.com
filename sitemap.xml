@@ -224,7 +224,11 @@
 	</url>
 	<url>
 		<loc>https://assethoard.com/blog/category/news</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://assethoard.com/blog/assethoard-2026-year-in-review</loc>
+		<lastmod>2026-12-23</lastmod>
 	</url>
 	<url>
 		<loc>https://assethoard.com/blog/your-indie-game-is-a-business</loc>
@@ -365,6 +369,10 @@
 	<url>
 		<loc>https://assethoard.com/blog/hello-world</loc>
 		<lastmod>2025-01-09</lastmod>
+	</url>
+	<url>
+		<loc>https://assethoard.com/releases/0.3.5</loc>
+		<lastmod>2026-12-23</lastmod>
 	</url>
 	<url>
 		<loc>https://assethoard.com/releases/0.3.4</loc>
