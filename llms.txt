@@ -116,7 +116,7 @@
 - [/blog/category/news](https://assethoard.com/blog/category/news): AssetHoard news and feature announcements, plus engineering deep dives on how we built them, from Rust and Tauri performance to file format parsing.
 
 ## Blog
-- [/blog/assethoard-2026-year-in-review](https://assethoard.com/blog/assethoard-2026-year-in-review): From a closed beta in January to the doorstep of 1.0: a month-by-month look at what AssetHoard helped you do in 2026, and the work behind it.
+- [/blog/assethoard-2026-year-in-review](https://assethoard.com/blog/assethoard-2026-year-in-review): From a closed beta in January to 0.3.5 in December: a month-by-month look at what AssetHoard helped you do in 2026, and the work behind it.
 - [/blog/your-indie-game-is-a-business](https://assethoard.com/blog/your-indie-game-is-a-business): The moment you put a price on your game, it gets a second job: convincing strangers to pay. Plan for that from day one, not launch week.
 - [/blog/artist-spotlight-life-altered](https://assethoard.com/blog/artist-spotlight-life-altered): Solo developer Christoph Kühl on Life Altered, a dice-driven nature deckbuilder, and how he mixes commissions, asset packs and public domain scientific art on an indie budget.
 - [/blog/fbx-vs-glb](https://assethoard.com/blog/fbx-vs-glb): FBX is Autodesk's interchange format; GLB is the binary form of the open glTF standard. How they differ on materials, animation, size and engine support.

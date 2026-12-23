@@ -14,7 +14,7 @@
 			<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
 			<dc:creator>The AssetHoard Team</dc:creator>
 			<category>AssetHoard news</category>
-			<description>From a closed beta in January to the doorstep of 1.0: a month-by-month look at what AssetHoard helped you do in 2026, and the work behind it.</description>
+			<description>From a closed beta in January to 0.3.5 in December: a month-by-month look at what AssetHoard helped you do in 2026, and the work behind it.</description>
 			<content:encoded><![CDATA[<p><img src="https://assethoard.com/hero/assethoard-hero.png" alt="The AssetHoard library showing a grid of game asset thumbnails" /></p>
 <p>Nobody sets out to manage assets. You set out to make a game, and the folders get in the way. So we measure this year by what 32 releases took off your plate: less digging for files, fewer editor launches, and more time on the part you enjoy.</p>
 <p>Scroll through the year below, or pick a month to jump to it. After that, a closer look at what you can do now that you could not do in January.</p>
@@ -67,7 +67,6 @@
 <li><strong>Know what you can ship.</strong> Licences are detected on import, can be applied to a whole bundle at once, and can be used as a filter.</li>
 </ul>
 <h2 id="thank-you">Thank you</h2><p>The closed beta opened after 193 (squashed) commits. We are now at 1,764, and a lot of the ones in between began with a message from one of you: a bug report, a feature request, or a very strange file. Building AssetHoard alongside the people who use it has been the best part of the year. If you sent us something, thank you. It is a better application because of you.</p>
-<h2 id="next-stop-1-0">Next stop: 1.0</h2><p>AssetHoard 1.0 launches on <strong>16th February 2027</strong>. Until then the open beta is free to use on Windows, macOS and Linux.</p>
 <p><a href="https://assethoard.com/downloads" title="Download AssetHoard">Download AssetHoard</a>, and tell us on <a href="https://assethoard.com/discord" title="Discord">Discord</a> what you would like to see on next year&#39;s timeline.</p>
 <hr>
 <p><em>The AssetHoard team</em></p>
