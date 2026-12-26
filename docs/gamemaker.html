@@ -95,7 +95,9 @@
 					"Access is denied for this document",
 					// Amplitude session replay touches a focused cross-origin iframe (e.g. a YouTube embed) on window blur
 					"Blocked a frame with origin",
-					"Permission denied to access property \"addEventListener\" on cross-origin object"
+					"Permission denied to access property \"addEventListener\" on cross-origin object",
+					// Injected by a WASM memory inspection extension, not our code
+					"Identifier 'MemoryWrapper' has already been declared"
 				],
 				// Drop errors from bots, browser extensions and Google's Subscribe with Google script
 				checkIgnore: function (isUncaught, args, payload) {
@@ -182,7 +184,7 @@
 		<link href="../_app/immutable/chunks/envcnhJx.js" rel="modulepreload">
 		<link href="../_app/immutable/chunks/DYrviY11.js" rel="modulepreload">
 		<link href="../_app/immutable/chunks/Bbkvzshl.js" rel="modulepreload">
-		<link href="../_app/immutable/entry/app.BAVD_jTB.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.CdlQMD2m.js" rel="modulepreload">
 		<link href="../_app/immutable/nodes/0.zQ33RBHx.js" rel="modulepreload">
 		<link href="../_app/immutable/chunks/BLXQ4ufn.js" rel="modulepreload">
 		<link href="../_app/immutable/chunks/ClzRTk8S.js" rel="modulepreload">
@@ -240,16 +242,16 @@
 			
 			<script>
 				{
-					__sveltekit_16d6kmu = {
+					__sveltekit_2dpvwd = {
 						base: new URL("..", location).pathname.slice(0, -1),
-						version: "1798015137353"
+						version: "1798284958137"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("../_app/immutable/entry/start.DNIkNik8.js").then(async (kit) => {
-						kit.init(__sveltekit_16d6kmu);
-						const app = await import("../_app/immutable/entry/app.BAVD_jTB.js");
+						kit.init(__sveltekit_2dpvwd);
+						const app = await import("../_app/immutable/entry/app.CdlQMD2m.js");
 						kit.start(app, element, {
 							node_ids: [0, 2, 22],
 							data: [null,null,null],
