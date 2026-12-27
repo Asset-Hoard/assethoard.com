@@ -2205,49 +2205,131 @@ normal_texture = ExtResource(&quot;2_normal&quot;)</code></pre><p>The shape is s
 ]]></content:encoded>
 		</item>
 		<item>
-			<title>Best Offline Asset Manager for Indie Developers</title>
+			<title>Best Asset Managers for Indie Game Developers</title>
 			<link>https://assethoard.com/blog/best-offline-asset-manager-indie-developers</link>
 			<guid isPermaLink="true">https://assethoard.com/blog/best-offline-asset-manager-indie-developers</guid>
 			<pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
 			<dc:creator>Mark Gandolfo</dc:creator>
 			<category>Guides</category>
-			<description>A look at offline asset managers for game developers, and how to pick one that handles engine-specific formats.</description>
-			<content:encoded><![CDATA[<p><img src="https://assethoard.com/hero/assethoard-backgrounds.png" alt="Best Offline Asset Manager for Indie Developers" /></p>
-<div class="figure-inline">
-<p class="figure-inline__text">If you've spent any time building games as an indie developer, you've probably hit the same wall: a folder full of assets that's completely out of control. Hundreds of sprites, sound files, models, textures, and Unity packages, organised by a naming convention you invented two years ago and have since partially abandoned. The folder called "final" next to the folder called "final_v2" next to the folder called "actually_final".</p>
-<a href="https://assethoard.com/blog/2026/messy-assetfolder.png" target="_blank" rel="noopener noreferrer" class="figure-inline__image"><img src="https://assethoard.com/blog/2026/messy-assetfolder.png" alt="A chaotic asset folder full of duplicates, inconsistent naming conventions, and final_v2-style filenames" title="A typical messy asset folder" loading="lazy"></a>
-</div><p>The obvious solution is an asset manager. The question is which one, and whether it needs to be online at all.</p>
-<h2 id="the-problem-with-cloud-first-tools">The problem with cloud-first tools</h2><p>A lot of creative tools have gone cloud-first. It makes sense from a business perspective: recurring revenue, easy updates, cross-device sync. But for game developers, it introduces a set of problems that don&#39;t get talked about enough.</p>
-<p>Connectivity is the obvious one. Game developers work everywhere. On trains with patchy mobile signal, at game jams where the venue wifi is already overloaded, in coffee shops with paywalled connections, on planes. If your asset library lives behind a login screen and an internet connection, you&#39;re stuck the moment you lose signal.</p>
-<p>Then there&#39;s data ownership. If your assets and all the organisational work you&#39;ve done (the tags, the collections, the metadata) live on someone else&#39;s server, you&#39;re renting access to your own library. Cloud tools shut down. Companies get acquired. Services pivot. When that happens, your organisational work evaporates. You get an email saying you have 30 days to export what you can, and then it&#39;s gone.</p>
-<p>Worth checking the terms of service while you&#39;re at it. A surprising number of &quot;free&quot; creative tools quietly grant themselves a perpetual licence to your uploads, or reserve the right to use them for &quot;improving our services&quot; (read: training the next generative model on the concept art you spent six months on). Your assets are your IP. They shouldn&#39;t be someone else&#39;s training data.</p>
-<p>And then there&#39;s subscription fatigue. Indie devs are already juggling engine licences, hosting costs, asset store purchases, and a dozen other recurring expenses. Another $5 or $10 a month tool adds up. A tool that helps you organise files you already own shouldn&#39;t itself be a recurring bill.</p>
-<p>An offline, local-first approach sidesteps all of this. Your data lives on your machine. No connection required. No account to log into. No risk that the company folds and takes your library organisation with it.</p>
-<h2 id="what-to-look-for">What to look for</h2><p>Not all offline tools are equal. A few things actually matter for game development specifically.</p>
-<p>Local storage is the baseline: all data on your machine, no cloud dependency. From there, format support is where a lot of general-purpose tools fall short. Game development uses formats that design tools have never heard of: <code>.unitypackage</code>, <code>.aseprite</code>, <code>.tres</code>, <code>.gdscript</code>, <code>.fbx</code>, <code>.gltf</code>, <code>.blend</code>. An asset manager that only handles images and videos isn&#39;t much use when half your library is game-engine-specific files.</p>
-<p>You shouldn&#39;t need an account. You should be able to install the thing and start using it immediately, without creating yet another login or agreeing to yet another privacy policy. Pricing should match: a tool that organises your files is a utility. It should be bought, not rented.</p>
-<p>Preview capabilities are the next thing. Filenames alone aren&#39;t enough. You need to be able to see what a file actually is, whether that is viewing a 3D model, playing a sound, or previewing an animated sprite, without opening a separate application for each one.</p>
-<p>And finally, tagging and search. Folders scale reasonably well up to a few hundred files. Past that, you need a proper tagging and search system, because hierarchical folder structures break down when a single asset fits into multiple categories.</p>
-<h2 id="the-options">The options</h2><h3 id="manual-folder-systems">Manual folder systems</h3><p>This is where everyone starts, and for good reason: it&#39;s free and requires no setup. For small libraries, say the assets for a single project, it works fine.</p>
-<p>The problems start when your library grows across multiple projects. There&#39;s no preview beyond what your OS provides. Tagging doesn&#39;t exist. Search is limited to filenames. Duplicate files accumulate. You end up with a sprawling directory structure that only makes sense to you, and only barely.</p>
-<p>Folders are a perfectly reasonable starting point. They stop being sufficient once you have more files than you can hold in your head.</p>
-<h3 id="eagle-cool">Eagle.cool</h3><div class="figure-inline figure-inline--reverse">
-<p class="figure-inline__text">Eagle is a polished visual file organiser with a nice interface and a solid tagging system. It handles images and video well, has a clean design, and costs $29.95 as a one-time purchase. For designers and illustrators, it's genuinely excellent.</p>
+			<description>AssetHoard, Anchorpoint, Eagle and Hydrus compared for indie game developers: which one fits your library, and when you need version control instead.</description>
+			<content:encoded><![CDATA[<p><img src="https://assethoard.com/hero/assethoard-backgrounds.png" alt="AssetHoard showing a library of game background art as a grid of thumbnails, with details for the selected image" /></p>
+<p><strong>The short answer:</strong> if you&#39;re a solo developer with a big pile of downloaded game assets, use AssetHoard. If you&#39;re a team that needs version control and file locking, use Anchorpoint. If your library is mostly images and references, use Eagle. If you want something free and don&#39;t mind a learning curve, use Hydrus Network.</p>
+<p>We make AssetHoard, so weigh that up as you read. The other three are good tools, and for some people they&#39;re the better choice. Prices and features were checked in December 2026.</p>
+<h2 id="the-four-compared">The four compared</h2><div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>AssetHoard</th>
+<th>Anchorpoint</th>
+<th>Eagle</th>
+<th>Hydrus Network</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Best for</td>
+<td>Solo developers with a large asset library</td>
+<td>Teams working on a shared project</td>
+<td>Designers collecting images and references</td>
+<td>People who love detailed tagging</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>$49 USD once, free to try</td>
+<td>Free for non-commercial use. Teams pay €20 per user a month, billed annually</td>
+<td>$34.95 USD once, 30-day trial</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Windows, macOS, Linux</td>
+<td>Windows, macOS</td>
+<td>Windows, macOS</td>
+<td>Windows, Linux, macOS from source</td>
+</tr>
+<tr>
+<td>Where your library lives</td>
+<td>Your computer</td>
+<td>Your own storage or Git server, with metadata synced through the cloud</td>
+<td>Your computer</td>
+<td>Your computer</td>
+</tr>
+<tr>
+<td>3D model preview</td>
+<td>Yes, with animation playback</td>
+<td>Yes, thumbnails</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Unity <code>.unitypackage</code></td>
+<td>Browse the contents</td>
+<td>Not listed</td>
+<td>Not supported</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Unreal <code>.uasset</code></td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Not listed</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Godot <code>.tres</code></td>
+<td>Yes</td>
+<td>Not listed</td>
+<td>Not supported</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Version control</td>
+<td>No (planned)</td>
+<td>Yes, built on Git</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody></table></div>
+<p>&quot;Not listed&quot; means we couldn&#39;t find it in the tool&#39;s own documentation.</p>
+<h2 id="asset-manager-or-version-control">Asset manager or version control?</h2><p>These two get mixed up all the time, and picking the wrong kind of tool is an expensive way to find out.</p>
+<p><strong>An asset manager looks after everything you own.</strong> The Humble Bundle from three years ago, the itch.io packs, the sound effects you bought for a game you never finished. Its job is to help you find a file and get it into whatever you&#39;re making now.</p>
+<p><strong>Version control looks after one project.</strong> Git LFS, Perforce and Unity Version Control record what changed, who changed it, and how to get back to last Tuesday when it all worked. They don&#39;t help you find a tree you downloaded in 2023.</p>
+<p>Working alone, you probably want an asset manager for your library and Git for your project. In a team, Anchorpoint covers a good part of both.</p>
+<h2 id="what-to-look-for">What to look for</h2><p>A few things matter more for games than for other creative work:</p>
+<ul>
+<li><strong>Your formats.</strong> Plenty of tools handle images and video. Fewer can open a <code>.unitypackage</code>, a <code>.tres</code>, an <code>.aseprite</code> or a <code>.blend</code>.</li>
+<li><strong>Previews.</strong> You need to see the model, hear the sound and watch the sprite move, without opening three other programs.</li>
+<li><strong>Search and tags.</strong> Folders break down once one asset belongs in four places.</li>
+<li><strong>Offline use.</strong> Game jam wifi is terrible, and a library behind a login is no use on a train.</li>
+<li><strong>Price.</strong> A tool that organises files you already own shouldn&#39;t have to be another monthly bill.</li>
+</ul>
+<h2 id="assethoard">AssetHoard</h2><p><strong>Best for solo developers and artists with a large, mixed asset library.</strong></p>
+<p><a href="https://assethoard.com/hero/assethoard-backgrounds.png" title="AssetHoard, an offline asset manager for indie developers" target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/hero/assethoard-backgrounds.png" alt="AssetHoard library showing a grid of game-ready background art with previews, tags, and search visible in a local-first asset manager built for indie developers" title="AssetHoard, an offline asset manager for indie developers" width="1920" height="1032" loading="eager" decoding="async"></a></p>
+<p><a href="https://assethoard.com/game-asset-management" title="AssetHoard">AssetHoard</a> is a desktop app for Windows, macOS and Linux that puts every asset you own in one searchable library. It reads 80+ formats, including <a href="https://assethoard.com/unity-asset-manager" title="Unity packages">Unity packages</a>, <a href="https://assethoard.com/godot-asset-manager" title="Godot resources">Godot resources</a>, <a href="https://assethoard.com/unreal-asset-manager" title="Unreal packages">Unreal packages</a>, Aseprite files, 3D models and audio.</p>
+<p>You can rotate models and play their animations, scrub through sprites, listen to sounds, and look inside zips without unpacking them. <a href="https://assethoard.com/semantic-search" title="Semantic search">Semantic search</a> finds things by what they look like, which helps when the file is called <code>T_04b.png</code>. When you find what you want, drag it into your project.</p>
+<p>Everything stays <a href="https://assethoard.com/local-first" title="on your machine">on your machine</a>, with no account. It&#39;s free to try, then $49 USD once.</p>
+<p><strong>Where it falls short:</strong> there&#39;s no version control yet, though it&#39;s on our roadmap, and no shared team library. It also has no browser extension for saving references from the web, which Eagle does very well.</p>
+<h2 id="anchorpoint">Anchorpoint</h2><p><strong>Best for small teams who need version control that artists will actually use.</strong></p>
+<p><a href="https://www.anchorpoint.app/" title="Anchorpoint" target="_blank" rel="noopener noreferrer">Anchorpoint</a> puts a friendly visual layer over Git. You browse your project as thumbnails, tag and comment on files, lock the ones you&#39;re editing, and commit without touching a terminal. It works with Unreal, Unity and Godot projects, and shows <a href="https://docs.anchorpoint.app/assets/browser/" title="thumbnails" target="_blank" rel="noopener noreferrer">thumbnails</a> for formats such as FBX, Blender, Substance and <code>.uasset</code>.</p>
+<p>It&#39;s <a href="https://anchorpoint.app/pricing" title="free for non-commercial use" target="_blank" rel="noopener noreferrer">free for non-commercial use</a> by one person. The Team plan is €20 per user a month billed annually, or €25 month to month, and studios with under €100,000 in funding and revenue get half off.</p>
+<p><strong>Where it falls short:</strong> it&#39;s built around projects and repositories, so it&#39;s more than you need if you just want to search a pile of downloaded packs. There&#39;s no Linux version, and tags and locks sync through a cloud service unless you&#39;re on the Organization plan and host it yourself.</p>
+<h2 id="eagle">Eagle</h2><p><strong>Best for image-heavy libraries, mood boards and references.</strong></p>
+<div class="figure-inline figure-inline--reverse">
+<p class="figure-inline__text">Eagle is a polished visual organiser with excellent tagging and a browser extension that saves images straight from the web. It handles <a href="https://en.eagle.cool/support/article/what-file-formats-does-eagle-support" title="File formats Eagle supports">a long list of formats</a>, including video, audio and fonts. It costs <a href="https://en.eagle.cool/store" title="Eagle pricing">$34.95 USD once</a>, for two devices.</p>
 <a href="https://assethoard.com/blog/2026/best-offline-asset-manager/eagle.png" target="_blank" rel="noopener noreferrer" class="figure-inline__image"><img src="https://assethoard.com/blog/2026/best-offline-asset-manager/eagle.png" alt="Eagle.cool app icon, a polished visual file organiser aimed at designers and illustrators" title="Eagle.cool" loading="lazy"></a>
-</div><p>For game developers, it falls short in some important ways. There&#39;s no support for <code>.unitypackage</code> or other engine-specific formats. 3D model preview isn&#39;t there. Drag-to-engine workflow isn&#39;t part of its design, because it wasn&#39;t built with game engines in mind. Eagle is a great tool aimed squarely at designers. If your asset library is primarily images, it&#39;s worth considering. If it&#39;s primarily game assets, you&#39;re using a tool that wasn&#39;t made for your use case.</p>
-<h3 id="hydrus-network">Hydrus Network</h3><div class="figure-inline">
-<p class="figure-inline__text">Hydrus is free, open source, and extraordinarily powerful. Its tagging and search capabilities are genuinely impressive. It's built around the kind of detailed metadata management that booru-style image collections use, and it handles large libraries well.</p>
+</div><p><strong>Where it falls short:</strong> it was made for designers. There&#39;s no 3D model preview, Unity packages and Godot resources can&#39;t be opened, and there&#39;s no Linux version. We go through it in detail in <a href="https://assethoard.com/compare/eagle" title="Eagle vs AssetHoard">Eagle vs AssetHoard</a>.</p>
+<h2 id="hydrus-network">Hydrus Network</h2><p><strong>Best for tagging enthusiasts who want free and powerful.</strong></p>
+<div class="figure-inline">
+<p class="figure-inline__text"><a href="https://hydrusnetwork.github.io/hydrus/" title="Hydrus Network">Hydrus</a> is free and extraordinarily capable. It works like a private image board on your own computer, with deep tagging and search, and it handles very large collections of images, video and audio.</p>
 <a href="https://assethoard.com/blog/2026/best-offline-asset-manager/hydrus-white.png" target="_blank" rel="noopener noreferrer" class="figure-inline__image"><img src="https://assethoard.com/blog/2026/best-offline-asset-manager/hydrus-white.png" alt="The Hydrus Network interface, a dense and technical UI built around tag-based image library management" title="Hydrus Network interface" loading="lazy"></a>
-</div><p>The trade-off is complexity. The UI is dense and technical. Getting it set up and configured to your workflow takes real time and effort. And critically, it&#39;s built around images. There&#39;s no 3D model preview, no game package inspection, no concept of engine integration. It&#39;s a powerful tool for a specific use case, and that use case isn&#39;t game development.</p>
-<p>If you want maximum tagging control and are willing to invest time learning the tool, Hydrus is worth exploring. If you want something you can use immediately with game-specific files, it&#39;s not the right fit.</p>
-<h3 id="assethoard">AssetHoard</h3><p><a href="https://assethoard.com/hero/assethoard-backgrounds.png" title="AssetHoard, an offline asset manager for indie developers" target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/hero/assethoard-backgrounds.png" alt="AssetHoard library showing a grid of game-ready background art with previews, tags, and search visible in a local-first asset manager built for indie developers" title="AssetHoard, an offline asset manager for indie developers" width="1920" height="1032" loading="eager" decoding="async"></a></p>
-<p><a href="https://assethoard.com" title="AssetHoard">AssetHoard</a> is a <a href="https://assethoard.com" title="game asset manager">game asset manager</a> built specifically for indie developers and artists. It supports 80+ game-development-specific file formats: <code>.unitypackage</code>, <code>.aseprite</code>, <code>.tres</code>, <code>.krita</code>, <code>.fbx</code>, <code>.gltf</code>, <code>.blend</code>, <code>.wav</code>, <code>.ogg</code>, and more.</p>
-<p>Preview is built in for everything: 3D models with rotation, animated sprites, audio waveforms, texture tiling. You can tag assets, search across your entire library, and drag files directly into Unity or Godot. No account required. No subscription. One-time purchase at $49.</p>
-<p>It runs on Windows and Linux, with macOS support in development.</p>
-<p>It&#39;s narrower than Hydrus in terms of tagging depth, and it doesn&#39;t have Eagle&#39;s visual polish. What it does have is a focused set of features for the actual game development workflow, built around the file formats you&#39;re actually using.</p>
-<h2 id="picking-one">Picking one</h2><p>The best tool depends on your library size and what you&#39;re actually working with.</p>
-<p>Folders work fine for small collections and single projects. Eagle is a good choice if your library is primarily images and you want a well-designed, general-purpose organiser. Hydrus is for power users who want deep tagging control and are willing to spend time on configuration.</p>
-<p>If you&#39;re a game developer with a growing library of engine packages, 3D models, sprites, and audio (formats that general tools don&#39;t understand), then a purpose-built <a href="https://assethoard.com" title="local-first asset manager">local-first asset manager</a> is worth the investment.</p>
+</div><p><strong>Where it falls short:</strong> the interface is dense and takes real time to learn. It&#39;s built around media rather than games, so its <a href="https://hydrusnetwork.github.io/hydrus/filetypes.html" title="supported file types" target="_blank" rel="noopener noreferrer">supported file types</a> don&#39;t include 3D models or engine files.</p>
+<h2 id="which-one-should-you-pick">Which one should you pick?</h2><ul>
+<li><strong>Solo, with years of bundles and packs:</strong> AssetHoard.</li>
+<li><strong>A team sharing one project:</strong> Anchorpoint.</li>
+<li><strong>Mostly concept art, references and screenshots:</strong> Eagle.</li>
+<li><strong>No budget, and you enjoy configuring things:</strong> Hydrus Network.</li>
+<li><strong>A few hundred files for one game:</strong> plain folders. You don&#39;t need any of these yet.</li>
+</ul>
+<p>All four are free to try, so point one at your messiest folder and see how quickly you can find something you&#39;d forgotten you had. If that folder is full of game assets, <a href="https://assethoard.com/downloads" title="start with AssetHoard">start with AssetHoard</a>.</p>
 ]]></content:encoded>
 		</item>
 		<item>
@@ -2726,7 +2808,6 @@ normal_texture = ExtResource(&quot;2_normal&quot;)</code></pre><p>The shape is s
 			<category>Guides</category>
 			<description>Hand-picked HD game asset sites for 2026. 2D sprites, 3D models, PBR textures, audio. Mostly CC0, no sign-up, free for commercial use.</description>
 			<content:encoded><![CDATA[<p><img src="https://assethoard.com/blog/2026/asprite-animation.png" alt="The 15 Best Free HD Game Asset Sites in 2026" /></p>
-<p><em>Last updated April 2026</em></p>
 <p><a href="https://assethoard.com/blog/2026/asprite-animation.png" title="AssetHoard Asprite" target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/blog/2026/asprite-animation.png" alt="AssetHoard Asprite" title="AssetHoard Asprite" width="1780" height="888" loading="eager" decoding="async"></a></p>
 <p>Asset hunting is one of the great time sinks of indie game development. You sit down to build a level and somehow lose the morning to forum threads, broken Patreon links, and downloads that turn out to be 32x32 placeholders in disguise.</p>
 <p>The good news is that 2026 is a genuinely excellent year to be doing this. Plenty of artists, studios, and one-person operations now release HD, professional-quality work for free, often under licences that let you ship commercially without attribution.</p>
