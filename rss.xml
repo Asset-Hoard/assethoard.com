@@ -963,46 +963,91 @@
 ]]></content:encoded>
 		</item>
 		<item>
-			<title>You bought the bundle. Now find one tree.</title>
+			<title>How to Organise Game Assets from itch.io, Fab and Humble Bundle</title>
 			<link>https://assethoard.com/blog/you-bought-the-bundle</link>
 			<guid isPermaLink="true">https://assethoard.com/blog/you-bought-the-bundle</guid>
 			<pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
 			<dc:creator>Mark Gandolfo</dc:creator>
 			<category>Guides</category>
-			<description>Humble, itch.io and Fanatical asset bundles are the cheapest way to build a game asset library and the fastest way to lose one. Here is how to keep yours findable.</description>
-			<content:encoded><![CDATA[<p><img src="https://assethoard.com/blog/2026/2026-08-you-bought-the-bundle.png" alt="You bought the bundle. Now find one tree." /></p>
-<p><a href="https://assethoard.com/blog/2026/2026-08-you-bought-the-bundle.png" title="You bought the bundle. Now find one tree." target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/blog/2026/2026-08-you-bought-the-bundle.png" alt="A stack of plain cardboard boxes piled against a warm brown wall, illustrating an asset bundle you can't see inside" title="You bought the bundle. Now find one tree." width="1600" height="1474" loading="eager" decoding="async"></a></p>
-<p>A bundle turns up on Humble for twelve dollars: forty asset packs, a couple of hundred thousand files between them. You buy it without thinking twice, because a single character pack at full price would cost more than the whole thing. That maths holds up. I&#39;ve never met anyone who regretted the purchase.</p>
-<p>What people regret is the Tuesday six weeks later, when they need one stylised tree for a forest scene and know for a fact they own about nine hundred of them, somewhere.</p>
-<h2 id="what-actually-lands-on-your-drive">What actually lands on your drive</h2><p>When the bundle unlocks you get forty or fifty zip files, named however each creator felt like naming them. <code>LowPolyNature_v2_FINAL.zip</code>. <code>pack3.zip</code>. <code>Synty_POLYGON_Fantasy.zip</code>, which is thousands of files on its own. One has a <code>.unitypackage</code> in it and nothing else. Another is raw <code>.fbx</code> and <code>.png</code>. A third has a Godot addon folder, a set of <code>.uasset</code> files, and a readme explaining which is which. Two of them are the same assets from the same artist, uploaded twice under different version numbers.</p>
-<p>Nothing shares a structure. One creator sorts by biome, another by polygon count, a third tips everything into an <code>Assets/</code> folder and leaves it there. Forty packs, forty ideas about how a library should be laid out, and none of them match yours.</p>
-<h2 id="why-folders-dont-cut-it-here">Why folders don&#39;t cut it here</h2><p>For your own project files, a folder structure works fine. For a bundle haul it doesn&#39;t, and the reason is simple: you can&#39;t see into a zip without opening it.</p>
-<p>To find out whether <code>pack3.zip</code> has the tree you want, you unzip it and look. Do that fifty times and you&#39;ve lost an afternoon. So most people open two or three, take whatever is close enough, and leave the rest sealed. The bundle becomes a folder you feel slightly guilty about every time you scroll past it.</p>
-<p>The packs you do unzip cause the opposite problem. Now there are 200,000 loose files, your file explorer stalls trying to draw thumbnails, and searching by name only helps if you already remember what the artist called the thing. <code>tree_04_var_b.fbx</code> isn&#39;t much of a search term.</p>
-<p>A better default is to <a href="https://assethoard.com/blog/look-inside-archives-without-unzipping" title="index the archives without extracting them">index the archives without extracting them</a>: read the manifest, pull out the previews, leave the zip where it is. The haul stays compressed on disk and still becomes searchable.</p>
-<h2 id="the-engine-problem">The engine problem</h2><p>This is the bit that trips people up, and most advice skips it because most advice assumes you only work in Unity.</p>
-<p>Plenty of us don&#39;t. You might prototype in Godot, take a contract in Unreal, still have a GameMaker project from last year, and get Blender files from an artist friend. So the same tree can sit in your library as a bare <code>.fbx</code> in one pack, wrapped in a <code>.unitypackage</code> in another, as a <code>.tres</code> resource in a Godot addon, and as a <code>.uasset</code> you can&#39;t open outside the editor that made it.</p>
-<p>Four formats, one tree, and most search tools understand none of them. Unity-only tools read the <code>.unitypackage</code> and ignore the rest. Generic file browsers treat the four as unrelated blobs. So you end up buying assets you already own, because you had no way to tell you owned them.</p>
-<p>What helps is a catalogue that reads the formats properly: it opens a <code>.unitypackage</code>, walks a Godot <code>.tres</code> <a href="https://assethoard.com/blog/parsing-godot-tres-files" title="resource graph">resource graph</a>, handles <code>.yymps</code> and <code>.uasset</code>, and files all of them as the same kind of thing. The engine that wrapped the tree stops mattering.</p>
-<h2 id="what-findable-actually-means">What &quot;findable&quot; actually means</h2><p>Once you&#39;re a few thousand assets in, &quot;organised&quot; isn&#39;t really the goal any more. Findable is, and it comes down to four things.</p>
-<p>Seeing it. A cached thumbnail, generated once. Most asset hunting is visual anyway; you rarely remember the name, but you remember what it looked like.</p>
-<p>Describing it. Name search fails because you&#39;re searching your memory of the asset, not the artist&#39;s naming scheme. <a href="https://assethoard.com/semantic-search" title="Semantic search over the previews">Semantic search over the previews</a> lets you type &quot;gnarled dead tree&quot; and find it even when the file is called <code>T_04b</code>.</p>
-<p>Narrowing it. Tags you picked, rather than the folder someone else picked. The same asset can sit under &quot;trees&quot;, &quot;stylised&quot;, &quot;mobile-safe&quot; and &quot;that Humble bundle&quot; at once.</p>
-<p>Shipping it. The <a href="https://assethoard.com/blog/game-asset-licences-explained" title="licence">licence</a> travelling with the asset, instead of sitting in a readme inside a zip you&#39;ve since deleted. CC0, CC-BY with attribution, the Asset Store standard licence. It&#39;s easy to ignore until the day you ship commercially, and then it matters a great deal.</p>
-<h2 id="a-quick-pass-for-a-new-bundle">A quick pass for a new bundle</h2><p>Before you open a project, try this.</p>
-<ol>
-<li>Download the lot into one folder. Don&#39;t unzip, don&#39;t sort.</li>
-<li>Point your catalogue at the folder and let it index, overnight if it needs to. Fifty opaque zips become a set of previews you can actually look through.</li>
-<li>Skim the results once, quickly. You&#39;re not organising, just getting a rough sense of what came in.</li>
-<li>Tag the standouts and nothing else. Twenty minutes, maybe thirty assets. The rest stay findable by search, which is enough.</li>
-<li>Flag anything with an unusual licence. It&#39;s the one step that gets expensive if you skip it.</li>
-</ol>
-<p>No folder hierarchy, no naming convention, no promise to sort it properly at the weekend. A bundle is cheap and broad, and that only pays off if you can search it.</p>
-<h2 id="the-real-cost">The real cost</h2><p>The bundle cost twelve dollars, so it feels like it cost twelve dollars. It didn&#39;t. It also cost the twenty minutes at the start of a session spent hunting for something you own, the asset you bought a second time at full price because you&#39;d forgotten, and the scene you built with a placeholder cube because finding the real prop was more hassle than shipping the cube.</p>
-<p>An asset you can&#39;t find isn&#39;t doing much for you. It&#39;s just disk space.</p>
-<hr>
-<p><a href="https://assethoard.com/downloads" title="AssetHoard">AssetHoard</a> is a local-first desktop asset manager built for exactly this pile. It <a href="https://assethoard.com/archive" title="indexes archives without unpacking them">indexes archives without unpacking them</a>, reads <a href="https://assethoard.com/unity-asset-manager" title="Unity">Unity</a>, <a href="https://assethoard.com/godot-asset-manager" title="Godot">Godot</a>, Unreal and <a href="https://assethoard.com/gamemaker-asset-manager" title="GameMaker">GameMaker</a> formats as first-class citizens, generates previews, and lets you <a href="https://assethoard.com/semantic-search" title="search by what things look like">search by what things look like</a> rather than what they were named. It runs <a href="https://assethoard.com/local-first" title="entirely on your machine">entirely on your machine</a>, and it&#39;s a one-time purchase, not a subscription.</p>
-<p>The next bundle you buy is only cheap if you can find what&#39;s in it. <a href="https://assethoard.com/downloads" title="Download AssetHoard">Download AssetHoard</a> and point it at the pile.</p>
+			<description>Keep every download in one folder sorted by store, leave the zips zipped, and search the lot with an asset manager. Six steps, plus the quirks of itch.io, Fab and Humble Bundle.</description>
+			<content:encoded><![CDATA[<p><img src="https://assethoard.com/blog/2026/2026-08-you-bought-the-bundle.png" alt="A stack of plain cardboard boxes piled against a warm brown wall" /></p>
+<p><strong>The short answer:</strong> keep every download in one library folder, sorted by store and then by pack. Leave the zips zipped. Then point a game asset manager at the folder so you can search and preview everything at once, whichever store it came from.</p>
+<p>Folders tell you where a pack came from. Search tells you what&#39;s in it. Trying to make folders do both jobs is where most libraries fall apart.</p>
+<p>We make one of those asset managers, <a href="https://assethoard.com/game-asset-management" title="AssetHoard">AssetHoard</a>, so the later steps use it. The first two work with nothing but folders. Store details were checked in December 2026.</p>
+<h2 id="six-steps-to-one-searchable-library">Six steps to one searchable library</h2><h3 id="1-make-one-library-folder-sorted-by-store">1. Make one library folder, sorted by store</h3><p>Put it on a drive with plenty of room, outside any game project:</p>
+<pre><code class="hljs language-plaintext">GameAssets/
+├── itch.io/
+│   ├── Pixel Frog - Tiny Swords/
+│   └── ...
+├── Fab/
+│   ├── Models and textures/
+│   └── Unreal library project/
+└── Humble Bundle/
+    ├── 2026-08 Fantasy bundle/
+    └── ...</code></pre><p>Don&#39;t sort by type. A single pack can hold models, textures and sounds, and splitting it up separates the files from their licence and from each other. &quot;Which store, which pack&quot; always has one right answer. &quot;Is this a prop or an environment?&quot; doesn&#39;t.</p>
+<h3 id="2-download-the-packs-and-leave-them-zipped">2. Download the packs and leave them zipped</h3><p>Download the files while you can. Creators do take packs down, and a store library is not a backup.</p>
+<p>Put the creator&#39;s name in the filename if it&#39;s missing, because <code>pack3.zip</code> means nothing in six months. Don&#39;t unzip. Fifty extracted packs can mean hundreds of thousands of loose files, plus the original zips you were too nervous to delete.</p>
+<h3 id="3-index-the-whole-folder">3. Index the whole folder</h3><p>A file explorer can&#39;t search inside those zips by what things look like. An asset manager can.</p>
+<p>In AssetHoard, set up <code>GameAssets</code> as a <a href="https://assethoard.com/docs/watched-folders" title="watched folder">watched folder</a> and choose <strong>Nested bundles</strong>. Each store and pack becomes its own bundle, matching your folders, and anything you download later is imported automatically. It <a href="https://assethoard.com/archive" title="reads zip, RAR and tgz files in place">reads zip, RAR and tgz files in place</a>, along with <code>.unitypackage</code> files, so nothing gets extracted.</p>
+<p><a href="https://assethoard.com/pages/archive/assethoard-browse.png" title="An itch.io asset pack open in AssetHoard" target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/pages/archive/assethoard-browse.png" alt="A Tiny Swords asset pack from itch.io open in AssetHoard, with previews of the building and arrow sprites inside" title="An itch.io asset pack open in AssetHoard" width="1914" height="1074" loading="eager" decoding="async"></a></p>
+<h3 id="4-record-the-licence-while-the-store-page-is-open">4. Record the licence while the store page is open</h3><p>This is the one step that gets expensive if you skip it. Note the licence, the creator and the link to the page. Many packs come with a licence file, but plenty only state their terms on the store page, and pages change.</p>
+<p>In AssetHoard you can add a licence to a whole bundle, and the text is searchable. A spreadsheet works too. If you&#39;re not sure what the terms mean, start with <a href="https://assethoard.com/blog/game-asset-licences-explained" title="game asset licences explained">game asset licences explained</a>.</p>
+<h3 id="5-tag-the-standouts-and-stop-there">5. Tag the standouts and stop there</h3><p>Skim the previews once and tag the thirty or so assets you can already imagine using. Good tags describe style and use, such as <code>low-poly</code>, <code>forest</code> or <code>ui</code>. The store and pack are already covered by the folder.</p>
+<p>You don&#39;t need to tag the rest. You&#39;ll never finish, and search will find them.</p>
+<h3 id="6-search-the-library-before-you-buy-anything">6. Search the library before you buy anything</h3><p>This is where it pays off. Before you open a store, look at what you own. With <a href="https://assethoard.com/semantic-search" title="semantic search">semantic search</a> turned on you can type &quot;gnarled dead tree&quot; and find it even when the file is called <code>T_04b.png</code>. When you&#39;ve found it, drag it into your project.</p>
+<h2 id="whats-different-about-each-store">What&#39;s different about each store</h2><div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>itch.io</th>
+<th>Fab</th>
+<th>Humble Bundle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Where your purchases are</td>
+<td>Your library, or the bundle&#39;s own download page</td>
+<td>My Library on Fab, or the Epic Games Launcher</td>
+<td>Your Humble account, and often a second store</td>
+</tr>
+<tr>
+<td>What you usually get</td>
+<td>Zips from each creator</td>
+<td>Unreal files added to a project, or downloads such as FBX and glTF</td>
+<td>Direct downloads, or a key to redeem elsewhere</td>
+</tr>
+<tr>
+<td>Easy to miss</td>
+<td>Bundle items aren&#39;t added to your library</td>
+<td>A bundle shows up as separate listings</td>
+<td>Keys you haven&#39;t redeemed</td>
+</tr>
+</tbody></table></div>
+<h3 id="itch-io">itch.io</h3><p>itch.io <a href="https://itch.io/post/1500360" title="doesn&#39;t add everything in a bundle to your library" target="_blank" rel="noopener noreferrer">doesn&#39;t add everything in a bundle to your library</a>, which is why a bundle of a thousand items can look like it never arrived. You do own it all. The bundle&#39;s download page is in the Bundles tab under My purchases, and the itch app now supports bundles too.</p>
+<p>Don&#39;t download all thousand. Pick the packs you&#39;d use and leave the rest on the bundle page.</p>
+<p>Licences are set by each creator, so two packs from the same bundle can have quite different terms.</p>
+<h3 id="fab">Fab</h3><p>Fab gives you two kinds of files, and they need different handling.</p>
+<p><strong>Models and textures in common formats</strong>, such as FBX, glTF and OBJ, download like any other pack. If a listing offers one of these alongside Unreal files, keep a copy, because it will open in far more tools.</p>
+<p><strong>Unreal Engine packs</strong> have to be <a href="https://dev.epicgames.com/documentation/fab/purchasing-and-downloading-assets-in-fab" title="added to a project" target="_blank" rel="noopener noreferrer">added to a project</a> through the launcher or the Fab window in the editor. The simplest way to keep them together is one Unreal project that exists only as a library. Keep it inside your library folder and AssetHoard <a href="https://assethoard.com/unreal-asset-manager" title="reads its .uasset files directly">reads its <code>.uasset</code> files directly</a>. Add <code>**/Saved</code>, <code>**/Intermediate</code> and <code>**/DerivedDataCache</code> to the watch&#39;s ignore patterns so it skips Unreal&#39;s working files.</p>
+<p>You get full previews for packages saved in Unreal Engine 4.10 to 5.5. Anything saved in 5.6 or later is listed without a preview for now.</p>
+<p>If you buy a bundle on Fab, look for the individual listings. The bundle itself doesn&#39;t appear in My Library.</p>
+<h3 id="humble-bundle">Humble Bundle</h3><p>Check how a bundle is delivered before you plan around it. Some give you files to download from Humble. Others give you a key for another store:</p>
+<ul>
+<li><strong>Unity packs</strong> may use a code you <a href="https://assetstore.unity.com/humble-bundle-redemption" title="redeem on the Unity Asset Store" target="_blank" rel="noopener noreferrer">redeem on the Unity Asset Store</a>. One code adds the whole bundle to My Assets.</li>
+<li><strong>Unreal packs</strong> may go through the seller&#39;s own store first. <a href="https://forums.unrealengine.com/t/humble-bundle-offer/2658740" title="Buyers of one recent bundle" target="_blank" rel="noopener noreferrer">Buyers of one recent bundle</a> redeemed their code at Cosmos, then generated a separate Fab key for each pack.</li>
+</ul>
+<p>Redeem keys the day you buy. Since December 2024, Humble&#39;s terms have <a href="https://consumerrights.wiki/w/Humble_Bundle_alters_terms_of_sale" title="let it remove keys left unclaimed for three years" target="_blank" rel="noopener noreferrer">let it remove keys left unclaimed for three years</a>.</p>
+<p>Once they&#39;re redeemed, those packs live in the other store, so file them there. Unity packs download to <a href="https://assethoard.com/blog/how-to-organise-unity-asset-store-downloads" title="the Asset Store cache">the Asset Store cache</a>, which you can add as a second watched folder.</p>
+<h2 id="the-same-tree-in-four-formats">The same tree in four formats</h2><p>Buy from all three stores and you&#39;ll end up with the same kind of asset wrapped in different ways: a bare <code>.fbx</code>, a <code>.unitypackage</code>, a Godot <code>.tres</code> and an Unreal <code>.uasset</code>. A Unity-only tool won&#39;t help with the last two, and an image organiser won&#39;t open any of the engine formats.</p>
+<p>That&#39;s how people buy things twice. It&#39;s worth choosing a tool that reads the formats you own, not only the ones your current engine uses.</p>
+<h2 id="which-tool-should-you-use">Which tool should you use?</h2><ul>
+<li><strong>A few dozen packs, one engine:</strong> folders and a spreadsheet are fine.</li>
+<li><strong>Mixed packs from several stores and engines:</strong> this is what AssetHoard is for. It runs on Windows, macOS and Linux, keeps everything <a href="https://assethoard.com/local-first" title="on your computer">on your computer</a>, and is free to try, then $49 USD once.</li>
+</ul>
+<p>We compare the options properly in <a href="https://assethoard.com/blog/best-offline-asset-manager-indie-developers" title="the best asset managers for indie game developers">the best asset managers for indie game developers</a>.</p>
+<h2 id="the-bundle-was-never-really-twelve-dollars">The bundle was never really twelve dollars</h2><p>A bundle turns up for twelve dollars, forty packs in it, and you buy it without thinking twice. I&#39;ve never met anyone who regretted that part.</p>
+<p>What people regret is the Tuesday six weeks later, when they need one stylised tree and know for a fact they own about nine hundred of them, somewhere. So they use a placeholder cube, or they buy another tree.</p>
+<p>An asset you can&#39;t find is just disk space. <a href="https://assethoard.com/downloads" title="Download AssetHoard">Download AssetHoard</a>, point it at the pile, and see what you already own.</p>
 <p class="photo-credit">Hero photo by <a href="https://unsplash.com/@kseegars" title="Kadarius Seegars">Kadarius Seegars</a> on <a href="https://unsplash.com/photos/cardboard-boxes-against-brown-background-DevJkLB3hWE" title="Unsplash">Unsplash</a>.</p>
 ]]></content:encoded>
 		</item>
@@ -2291,7 +2336,7 @@ normal_texture = ExtResource(&quot;2_normal&quot;)</code></pre><p>The shape is s
 </tbody></table></div>
 <p>&quot;Not listed&quot; means we couldn&#39;t find it in the tool&#39;s own documentation.</p>
 <h2 id="asset-manager-or-version-control">Asset manager or version control?</h2><p>These two get mixed up all the time, and picking the wrong kind of tool is an expensive way to find out.</p>
-<p><strong>An asset manager looks after everything you own.</strong> The Humble Bundle from three years ago, the itch.io packs, the sound effects you bought for a game you never finished. Its job is to help you find a file and get it into whatever you&#39;re making now.</p>
+<p><strong>An asset manager looks after everything you own.</strong> The Humble Bundle from three years ago, the itch.io packs, the sound effects you bought for a game you never finished. Its job is to help you find a file and get it into whatever you&#39;re making now. If that pile is the problem, here&#39;s <a href="https://assethoard.com/blog/you-bought-the-bundle" title="how to organise assets from itch.io, Fab and Humble Bundle">how to organise assets from itch.io, Fab and Humble Bundle</a>.</p>
 <p><strong>Version control looks after one project.</strong> Git LFS, Perforce and Unity Version Control record what changed, who changed it, and how to get back to last Tuesday when it all worked. They don&#39;t help you find a tree you downloaded in 2023.</p>
 <p>Working alone, you probably want an asset manager for your library and Git for your project. In a team, Anchorpoint covers a good part of both.</p>
 <h2 id="what-to-look-for">What to look for</h2><p>A few things matter more for games than for other creative work:</p>
@@ -2591,7 +2636,7 @@ normal_texture = ExtResource(&quot;2_normal&quot;)</code></pre><p>The shape is s
 			<description>Humble Bundle packs, asset store purchases, and indie artist downloads pile up fast. Here is how I stopped drowning in folders and started actually finding what I need.</description>
 			<content:encoded><![CDATA[<p><img src="https://assethoard.com/blog/2026/how-i-manage-100000-assets.png" alt="How I Manage 100,000+ Game Assets Without Losing My Mind" /></p>
 <p>If you have been making games for more than a year, you probably have a problem.</p>
-<p>It starts innocently enough. A Humble Bundle here, a free asset pack from itch.io there, a few purchases from the Unity Asset Store, some textures you grabbed from a Blender artist&#39;s Gumroad. A single big Humble Bundle can add tens of thousands of files on its own. Before long you have hundreds of thousands of files spread across a dozen directories, and every time you sit down to work on a project you spend the first twenty minutes just trying to remember where you put that tileset.</p>
+<p>It starts innocently enough. A <a href="https://assethoard.com/blog/you-bought-the-bundle" title="Humble Bundle here, a free asset pack from itch.io there">Humble Bundle here, a free asset pack from itch.io there</a>, a few purchases from the Unity Asset Store, some textures you grabbed from a Blender artist&#39;s Gumroad. A single big Humble Bundle can add tens of thousands of files on its own. Before long you have hundreds of thousands of files spread across a dozen directories, and every time you sit down to work on a project you spend the first twenty minutes just trying to remember where you put that tileset.</p>
 <p>I have been there. This is what I learned.</p>
 <h2 id="the-directory-problem">The Directory Problem</h2><p>The instinct most developers have is to organise assets into folders. Environment, Characters, Audio, UI, and so on. It feels logical. It falls apart immediately.</p>
 <p>The first issue is that folder structures are rigid. When you download a pack from a Humble Bundle, it arrives with its own folder hierarchy. So does the next pack, and the one after that. You end up with either a mess of inconsistently structured vendor directories, or you spend hours manually reorganising files into your own structure -- only to repeat that work every time you download something new.</p>
