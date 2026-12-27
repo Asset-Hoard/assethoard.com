@@ -6,7 +6,99 @@
 		<atom:link href="https://assethoard.com/rss.xml" rel="self" type="application/rss+xml" />
 		<description>Guides, artist spotlights, indie life and engineering deep dives from the team behind AssetHoard, the local-first asset manager for indie game developers.</description>
 		<language>en-au</language>
-		<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<item>
+			<title>How to Keep One Asset Library for Unity, Godot and Unreal</title>
+			<link>https://assethoard.com/blog/one-asset-library-unity-godot-unreal</link>
+			<guid isPermaLink="true">https://assethoard.com/blog/one-asset-library-unity-godot-unreal</guid>
+			<pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Mark Gandolfo</dc:creator>
+			<category>Guides</category>
+			<description>Keep one library outside every project, store models as FBX or glTF, and copy in only what each game needs. Plus which files work in any engine, and which only work in the one they were made for.</description>
+			<content:encoded><![CDATA[<p><img src="https://assethoard.com/hero/assethoard-packs.png" alt="An AssetHoard library showing a grid of game asset packs, each with its own cover image" /></p>
+<p><strong>The short answer:</strong> put every asset you own in one folder that isn&#39;t part of any game. Use an asset manager that can read Unity, Godot and Unreal files to search it. When a game needs something, copy that one thing into the game&#39;s project.</p>
+<p>That way it doesn&#39;t matter which engine you&#39;re using this month. You look in the same place every time.</p>
+<p>We make one of those asset managers, <a href="https://assethoard.com/game-asset-management" title="AssetHoard">AssetHoard</a>, so the steps below use it. The folder part works without it. Engine and store details were checked in December 2026.</p>
+<h2 id="why-one-library">Why one library?</h2><p>Say you made a game in Unity last year, and you&#39;re starting a new one in Godot. You need a wooden barrel. You&#39;re fairly sure you bought one.</p>
+<p>It&#39;s in a Unity package, somewhere in Unity&#39;s download folder. Godot can&#39;t see it there. Unity&#39;s own browser can only show it to you if you open Unity. So you go and find another barrel.</p>
+<p>Each engine only shows you the project you have open. The more engines you use, the more places your assets hide. One library fixes that by keeping everything in a single place that belongs to you and not to an engine.</p>
+<h2 id="how-to-set-it-up">How to set it up</h2><h3 id="1-make-one-folder-outside-every-game">1. Make one folder, outside every game</h3><pre><code class="hljs language-plaintext">GameAssets/
+├── itch.io/
+├── Unity packages/
+├── Godot resources/
+└── Unreal library project/</code></pre><p>The names inside don&#39;t matter much. If you already sort by store and pack, as in our guide to <a href="https://assethoard.com/blog/you-bought-the-bundle" title="organising assets from itch.io, Fab and Humble Bundle">organising assets from itch.io, Fab and Humble Bundle</a>, keep doing that.</p>
+<p>What matters is that the folder isn&#39;t inside a game project. If it is, the engine will try to import the whole thing, and Unity and Godot will leave their own extra files beside your assets.</p>
+<h3 id="2-point-one-search-at-all-of-it">2. Point one search at all of it</h3><p>In AssetHoard, add <code>GameAssets</code> as a <a href="https://assethoard.com/docs/watched-folders" title="watched folder">watched folder</a>. You can then search and preview everything in it without opening an engine:</p>
+<ul>
+<li><strong><a href="https://assethoard.com/unity-asset-manager" title="Unity">Unity</a>:</strong> the models, textures and sounds inside <code>.unitypackage</code> files.</li>
+<li><strong><a href="https://assethoard.com/godot-asset-manager" title="Godot">Godot</a>:</strong> materials, animated sprites, tilesets and fonts saved as <code>.tres</code> files.</li>
+<li><strong><a href="https://assethoard.com/unreal-asset-manager" title="Unreal">Unreal</a>:</strong> models, sprites and sounds in <code>.uasset</code> files saved in Unreal Engine 4.10 to 5.5. Anything from 5.6 or later is listed without a preview for now.</li>
+<li><strong>Everything else:</strong> ordinary models, images and sounds, including the ones still inside zips.</li>
+</ul>
+<p>Now a search for &quot;barrel&quot; finds the one in the Unity package, even though you&#39;re working in Godot.</p>
+<h3 id="3-copy-what-you-need-into-the-game">3. Copy what you need into the game</h3><p>Drag the barrel from your library into your project. The library keeps the original, and the game gets a copy.</p>
+<p>If you improve the barrel later, save the better version back to the library. Otherwise it ends up buried in a game you&#39;ve stopped working on.</p>
+<h2 id="will-an-asset-made-for-one-engine-work-in-another">Will an asset made for one engine work in another?</h2><p>You&#39;ve found the barrel. It came in a Unity package, and your new game is in Godot. Can you use it?</p>
+<p><strong>You can use most of it.</strong> A barrel like that is really several files:</p>
+<ul>
+<li><strong>The model</strong>, an <code>.fbx</code> file. Godot can open it.</li>
+<li><strong>The textures</strong>, the <code>.png</code> images that make it look like wood. Godot can open those too.</li>
+<li><strong>The material</strong>, a <code>.mat</code> file that tells Unity how to put the textures on the model. Only Unity understands it.</li>
+<li><strong>The prefab</strong>, a <code>.prefab</code> file that bundles it all up, ready to drop into a Unity scene. Only Unity understands that as well.</li>
+</ul>
+<p>So you copy the model and the textures into Godot, then make a new material there. That usually takes a few minutes, and you didn&#39;t have to buy another barrel.</p>
+<p><a href="https://assethoard.com/hero/assethoard-unity.png" title="A Unity package in AssetHoard. Other engines can open the .fbx models, but not the .prefab and .mat files" target="_blank" rel="noopener noreferrer"><img src="https://assethoard.com/hero/assethoard-unity.png" alt="A Unity package open in AssetHoard, with FBX models shown next to the Unity prefabs and materials made from them" title="A Unity package in AssetHoard. Other engines can open the .fbx models, but not the .prefab and .mat files" width="1920" height="1032" loading="eager" decoding="async"></a></p>
+<p>The same rule covers nearly everything you own. <strong>Ordinary files work anywhere. Files an engine made for itself only work in that engine.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Files</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Work in all three</strong></td>
+<td>FBX models, PNG and TGA images, WAV and OGG sounds, TTF and OTF fonts</td>
+</tr>
+<tr>
+<td><strong>Unity only</strong></td>
+<td>Prefabs, <code>.mat</code> materials, C# scripts</td>
+</tr>
+<tr>
+<td><strong>Godot only</strong></td>
+<td><code>.tres</code> and <code>.tscn</code> files, GDScript</td>
+</tr>
+<tr>
+<td><strong>Unreal only</strong></td>
+<td><code>.uasset</code> and <code>.umap</code> files, which include Blueprints and materials</td>
+</tr>
+</tbody></table></div>
+<p>glTF models nearly make the first row. Godot and Unreal Engine 5 open them, but Unity needs <a href="https://docs.unity3d.com/Packages/com.unity.cloud.gltfast@6.10/manual" title="a free add-on called glTFast" target="_blank" rel="noopener noreferrer">a free add-on called glTFast</a>. We compare the two in <a href="https://assethoard.com/blog/fbx-vs-glb" title="FBX vs GLB">FBX vs GLB</a>.</p>
+<h3 id="watch-out-for-unreal-packs">Watch out for Unreal packs</h3><p>Unreal turns everything into its own <code>.uasset</code> format, including models and textures. If a pack only comes as <code>.uasset</code> files, you can&#39;t open it in Unity or Godot. You&#39;d have to export each piece from the Unreal Editor first.</p>
+<p>So if a store offers an FBX or glTF download as well, grab that one too, even if you only use Unreal today.</p>
+<h3 id="check-youre-allowed-to">Check you&#39;re allowed to</h3><p>Being able to open a file isn&#39;t the same as having permission to use it.</p>
+<ul>
+<li><strong>Unity Asset Store:</strong> Unity says you <a href="https://support.unity.com/hc/en-us/articles/34387186019988-Can-I-use-assets-from-the-Asset-Store-with-other-engines" title="can use assets with other engines" target="_blank" rel="noopener noreferrer">can use assets with other engines</a> if you follow the store&#39;s licence. Some assets have extra terms of their own.</li>
+<li><strong>Fab:</strong> the <a href="https://www.fab.com/eula" title="Standard License" target="_blank" rel="noopener noreferrer">Standard License</a> isn&#39;t limited to Unreal Engine, but some of Epic&#39;s own packs are. <a href="https://www.fab.com/listings/008fe959-5511-428e-93bd-f99b1179f6d5" title="City Sample Buildings" target="_blank" rel="noopener noreferrer">City Sample Buildings</a>, for example, is marked &quot;UE-Only Content&quot;.</li>
+<li><strong>itch.io and everywhere else:</strong> each creator sets the terms, so read the page.</li>
+</ul>
+<p>Write the answer down when you download the pack. In AssetHoard you can add a licence and notes to the whole pack. If the terms are confusing, start with <a href="https://assethoard.com/blog/game-asset-licences-explained" title="game asset licences explained">game asset licences explained</a>.</p>
+<h2 id="if-it-looks-wrong-in-the-new-engine">If it looks wrong in the new engine</h2><p>Sometimes the barrel arrives and something is off. It&#39;s usually one of these:</p>
+<ul>
+<li><strong>It&#39;s grey.</strong> The material didn&#39;t come with it. Make a new one and add the textures. If one texture seems to hold three images in one, that&#39;s <a href="https://assethoard.com/blog/pbr-vs-orm-explained" title="an ORM texture">an ORM texture</a>.</li>
+<li><strong>It&#39;s tiny, huge or lying on its side.</strong> Unity and Godot measure in metres and Unreal measures in centimetres. Unreal also treats a different direction as up. Change the scale or rotation in the import settings. Epic&#39;s <a href="https://dev.epicgames.com/documentation/unreal-engine/migrating-assets-from-unity-to-unreal-engine" title="Unity to Unreal guide" target="_blank" rel="noopener noreferrer">Unity to Unreal guide</a> shows where they are.</li>
+<li><strong>The bumps look like dents.</strong> Unreal reads normal maps, the images that fake surface detail, the opposite way up to Unity and Godot. Turn on <strong>Flip Green Channel</strong> in <a href="https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-reference/texture-type-normal-map" title="Unity" target="_blank" rel="noopener noreferrer">Unity</a> or <a href="https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine" title="Unreal" target="_blank" rel="noopener noreferrer">Unreal</a>, or <strong>Normal Map Invert Y</strong> in Godot.</li>
+</ul>
+<h2 id="do-you-need-an-asset-manager-for-this">Do you need an asset manager for this?</h2><ul>
+<li><strong>One engine and a handful of packs:</strong> no. A tidy folder is enough.</li>
+<li><strong>Two or more engines, or years of downloads:</strong> it&#39;s worth it, as long as the tool can read every engine you use. A Unity-only tool can&#39;t help with your Godot files.</li>
+<li><strong>A team working on one project:</strong> you&#39;ll want version control as well. An asset manager looks after what you own, and version control looks after what you&#39;re building.</li>
+</ul>
+<p>AssetHoard runs on Windows, macOS and Linux, and keeps your library <a href="https://assethoard.com/local-first" title="on your own computer">on your own computer</a>. It&#39;s free to try, then $49 USD once. It won&#39;t convert a Unity material into a Godot one, and it doesn&#39;t have version control yet, though that&#39;s on <a href="https://assethoard.com/roadmap" title="our roadmap">our roadmap</a>. For other options, see <a href="https://assethoard.com/blog/best-offline-asset-manager-indie-developers" title="the best asset managers for indie game developers">the best asset managers for indie game developers</a>.</p>
+<h2 id="your-next-engine-wont-be-your-last">Your next engine won&#39;t be your last</h2><p>People change engines. A jam uses Godot, a client wants Unity, and a new idea looks better in Unreal. The barrels, trees and footsteps you&#39;ve collected can come with you each time, as long as you can find them.</p>
+<p><a href="https://assethoard.com/downloads" title="Download AssetHoard">Download AssetHoard</a>, point it at everything you&#39;ve got, and see how much of it you can use in your next game.</p>
+]]></content:encoded>
+		</item>
 		<item>
 			<title>AssetHoard in 2026: a year in 32 releases</title>
 			<link>https://assethoard.com/blog/assethoard-2026-year-in-review</link>

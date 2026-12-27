@@ -215,7 +215,7 @@
 	</url>
 	<url>
 		<loc>https://assethoard.com/blog/category/guides</loc>
-		<lastmod>2026-11-10</lastmod>
+		<lastmod>2026-12-28</lastmod>
 	</url>
 	<url>
 		<loc>https://assethoard.com/blog/category/artist-spotlight</loc>
@@ -228,6 +228,10 @@
 	<url>
 		<loc>https://assethoard.com/blog/category/news</loc>
 		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://assethoard.com/blog/one-asset-library-unity-godot-unreal</loc>
+		<lastmod>2026-12-28</lastmod>
 	</url>
 	<url>
 		<loc>https://assethoard.com/blog/assethoard-2026-year-in-review</loc>
