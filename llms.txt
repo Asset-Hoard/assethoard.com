@@ -107,6 +107,7 @@
 - [/tools/loop-maker](https://assethoard.com/tools/loop-maker): Turn a clip into a seamless loop for music and ambience.
 - [/tools/silence-trimmer](https://assethoard.com/tools/silence-trimmer): Auto-trim leading and trailing silence from a batch of clips.
 - [/tools/audio-normaliser](https://assethoard.com/tools/audio-normaliser): Match the loudness of a batch of clips by peak or LUFS.
+- [/tools/unitypackage-viewer](https://assethoard.com/tools/unitypackage-viewer): Open a .unitypackage without Unity, preview what is inside and extract it.
 - [/tools/licence-detector](https://assethoard.com/tools/licence-detector): Detect licences in a set of files and draft a credits block.
 - [/tools/metadata-inspector](https://assethoard.com/tools/metadata-inspector): Drop any asset and see everything about it.
 
@@ -122,7 +123,7 @@
 - [/blog/artist-spotlight-life-altered](https://assethoard.com/blog/artist-spotlight-life-altered): Solo developer Christoph Kühl on Life Altered, a dice-driven nature deckbuilder, and how he mixes commissions, asset packs and public domain scientific art on an indie budget.
 - [/blog/fbx-vs-glb](https://assethoard.com/blog/fbx-vs-glb): FBX is Autodesk's interchange format; GLB is the binary form of the open glTF standard. How they differ on materials, animation, size and engine support.
 - [/blog/what-is-a-uasset-file](https://assethoard.com/blog/what-is-a-uasset-file): A .uasset is Unreal Engine's binary package format, holding one asset such as a mesh or texture. What is inside, and how to open one outside Unreal.
-- [/blog/what-is-a-unitypackage-file](https://assethoard.com/blog/what-is-a-unitypackage-file): A .unitypackage is a compressed archive of Unity assets and their .meta files. What is inside, how to import one, and how to open one without Unity.
+- [/blog/what-is-a-unitypackage-file](https://assethoard.com/blog/what-is-a-unitypackage-file): A .unitypackage is a compressed archive of Unity assets and their .meta files. What is inside, how to import one, and how to open one without Unity. (Updated 2026-12-27)
 - [/blog/what-is-a-yymps-file](https://assethoard.com/blog/what-is-a-yymps-file): A .yymps file is a GameMaker local package: a zip of sprites, objects, sounds and more, exported from one project to import into another. How to open one.
 - [/blog/how-assethoard-plugins-work](https://assethoard.com/blog/how-assethoard-plugins-work): AssetHoard 0.3.1 adds plugins, starting with HEIC photos and a Godot editor bridge. Why we built them on a sandboxed V8 engine, what a plugin can and can't touch, and what happens when one breaks.
 - [/blog/how-we-built-the-assethoard-mcp-server](https://assethoard.com/blog/how-we-built-the-assethoard-mcp-server): AssetHoard's built-in MCP server lets Claude Code, Cursor, VS Code and Windsurf search your asset library and export into your game project. How we built it.

@@ -427,12 +427,13 @@
 <li>Leave <strong>Include dependencies</strong> ticked so materials, textures and scripts the assets rely on come along too.</li>
 <li>Click <strong>Export</strong> and choose where to save the file.</li>
 </ol>
-<h2 id="how-to-open-a-unitypackage-without-unity">How to open a .unitypackage without Unity</h2><p>Because a <code>.unitypackage</code> is a tar.gz archive, you do not need Unity to look inside:</p>
+<h2 id="how-to-open-a-unitypackage-without-unity">How to open a .unitypackage without Unity</h2><p>The quickest way is our free <a href="https://assethoard.com/tools/unitypackage-viewer" title="unitypackage viewer">unitypackage viewer</a>. Drop the file in and it puts the original folders back, previews the models, textures, materials, audio and scripts, and lets you download one file or everything as a ZIP. It runs in your browser, so the package is not uploaded anywhere.</p>
+<p>Because a <code>.unitypackage</code> is a tar.gz archive, you can also unpack it by hand:</p>
 <ul>
 <li><strong>7-Zip</strong> on Windows opens it in two steps: the gzip layer first, then the tar inside.</li>
 <li><strong>The <code>tar</code> command</strong>, built into Windows 10 and later, macOS and Linux, extracts it in one go: <code>tar -xzf MyPack.unitypackage -C extracted</code>.</li>
 </ul>
-<p>The catch is the layout described above. You get hundreds of GUID-named folders, each with a file called <code>asset</code>, and the only clue to what each one is sits in its <code>pathname</code> file. You can script your way round that, but you still end up with loose files and no previews, and you have learned nothing about the other 299 packages in your library.</p>
+<p>The catch with unpacking by hand is the layout described above. You get hundreds of GUID-named folders, each with a file called <code>asset</code>, and the only clue to what each one is sits in its <code>pathname</code> file. You can script your way round that, but you still end up with loose files and no previews, and you have learned nothing about the other 299 packages in your library.</p>
 <p>That is why so many Unity developers import packs into a throwaway project just to see what they bought. We wrote more about that habit, and where Unity keeps your downloads, in <a href="https://assethoard.com/blog/how-to-organise-unity-asset-store-downloads" title="how to organise Unity Asset Store downloads">how to organise Unity Asset Store downloads</a>.</p>
 <h2 id="previewing-unitypackage-files-in-assethoard">Previewing .unitypackage files in AssetHoard</h2><p>AssetHoard reads <code>.unitypackage</code> files directly and catalogues what is inside, without Unity:</p>
 <ul>
