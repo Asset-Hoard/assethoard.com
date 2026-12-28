@@ -15,7 +15,7 @@
 - [/variants](https://assethoard.com/variants): Group alternate versions of an asset together as variants.
 - [/archive](https://assethoard.com/archive): Archive assets you are not using without deleting them from your library.
 - [/unity-asset-manager](https://assethoard.com/unity-asset-manager): Import and browse Unity Asset Store .unitypackage files.
-- [/godot-asset-manager](https://assethoard.com/godot-asset-manager): Manage Godot resources (.tres, .tscn, .res) alongside the rest of your assets.
+- [/godot-asset-manager](https://assethoard.com/godot-asset-manager): Preview Godot .tres resources (Godot 3 and 4) and drag them into a project with their textures. Free editor plugin for Godot 4.2 and later, and an MCP server so AI tools can search the library and import assets.
 - [/unreal-asset-manager](https://assethoard.com/unreal-asset-manager): Read Unreal Engine .uasset and .umap packages directly (UE4.10 to UE5.5): classify, preview meshes, sprites, and audio, and export content back out with its dependencies. No Unreal Editor or plugin.
 - [/gamemaker-asset-manager](https://assethoard.com/gamemaker-asset-manager): Import and preview GameMaker resources (.yy, .yymps, .yyz): sprites, tilesets, objects, sounds, and fonts.
 - [/compare/eagle](https://assethoard.com/compare/eagle): Eagle vs AssetHoard: an honest comparison for game developers, covering 3D models, Aseprite, pixel art, PBR materials, .unitypackage and Godot files, and Linux support.
