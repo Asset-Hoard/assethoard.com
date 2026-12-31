@@ -2,12 +2,16 @@
 
 > AssetHoard is a local-first desktop asset manager for indie game developers and artists. It organises, previews, and searches your entire library across 80+ file formats, including Unity packages, Aseprite sprites, FBX, glTF, audio, fonts, and PBR materials. It runs offline with no account and no cloud sync, and is a one-time purchase with no subscription. Available for Windows 10+, macOS 11+, and Linux (tested on Ubuntu 20.04+).
 
-## Optional
-- [Sitemap](https://assethoard.com/sitemap.xml): Full list of pages, posts, and releases.
-- [Privacy policy](https://assethoard.com/privacy): How AssetHoard handles your data (it stays on your machine).
+## Pricing
+- Price: $49 USD, paid once. No subscription. Discounted to $29 during the beta, until 14th January 2027.
+- Free to download and use during the open beta, with no licence key needed.
+- Version 1.0 launches on 16th February 2027. From then the full app is free to try for 30 days, then a licence is needed.
+- A licence covers every update within the major version you buy. Licences bought during the beta cover all of 1.x.
+- One licence works on up to 2 devices, across Windows, macOS and Linux.
 
 ## Product
 - [Home](https://assethoard.com/): Overview of AssetHoard, the local-first game asset manager.
+- [/features](https://assethoard.com/features): What AssetHoard does: visual import, engine file support, previews for 80+ formats, semantic search, variants and licence tracking.
 - [/game-asset-management](https://assethoard.com/game-asset-management): Game asset management software for indie developers: what it covers, and how AssetHoard compares with folders and general-purpose DAM systems.
 - [/local-first](https://assethoard.com/local-first): Why AssetHoard keeps your library entirely on your machine, with no server or account.
 - [/semantic-search](https://assethoard.com/semantic-search): Find assets by meaning, not just filename, across your whole library.
@@ -25,6 +29,7 @@
 - [/3d-gamedev-and-artists](https://assethoard.com/3d-gamedev-and-artists): AssetHoard for 3D game developers and artists working with models and materials.
 - [/downloads](https://assethoard.com/downloads): Download the AssetHoard beta for Windows, macOS, and Linux.
 - [/purchase](https://assethoard.com/purchase): Buy AssetHoard with a one-time purchase, no subscription.
+- [/roadmap](https://assethoard.com/roadmap): What is being worked on now and what is planned next.
 - [/press-kit](https://assethoard.com/press-kit): Logos, screenshots, and brand assets for press and reviewers.
 - [/about](https://assethoard.com/about): About AssetHoard and the people building it.
 - [/contact](https://assethoard.com/contact): Get in touch with the AssetHoard team.
@@ -190,3 +195,7 @@
 - [/releases/0.1.2](https://assethoard.com/releases/0.1.2): Drag-and-drop anywhere, smarter image handling, and watched folders that remember your preferences.
 - [/releases/0.1.1](https://assethoard.com/releases/0.1.1): Linux builds are here! Debian and RPM packages ready to go, with AUR support on the way.
 - [/releases/0.1.0b](https://assethoard.com/releases/0.1.0b): After 193 commits of caffeine-fuelled development, we're thrilled to unleash AssetHoard to closed beta
+
+## Optional
+- [Sitemap](https://assethoard.com/sitemap.xml): Full list of pages, posts, and releases.
+- [Privacy policy](https://assethoard.com/privacy): How AssetHoard handles your data (it stays on your machine).
